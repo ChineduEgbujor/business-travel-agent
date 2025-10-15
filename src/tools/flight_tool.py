@@ -30,8 +30,8 @@ def search_flights_api(input_str: str) -> str:
         
         # Parse dates (simplified - in production, use proper date parsing)
         # For now, assume format like "March 15-18, 2025" or specific dates
-        departure_date = "2025-08-15"  # This should be parsed from dates input
-        return_date = "2025-08-18"     # This should be parsed from dates input
+        departure_date = "2025-11-15"  # This should be parsed from dates input
+        return_date = "2025-11-18"     # This should be parsed from dates input
         
         # Parse budget (remove $ and convert to number)
         budget_amount = float(budget.replace('$', '').replace(',', ''))

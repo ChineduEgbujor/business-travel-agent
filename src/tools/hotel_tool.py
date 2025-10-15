@@ -29,8 +29,8 @@ def search_hotels_api(input_str: str) -> str:
         apis = TravelAPIs.from_config()
         
         # Parse dates (simplified - in production, use proper date parsing)
-        checkin_date = "2025-08-15"    # This should be parsed from dates input
-        checkout_date = "2025-08-18"   # This should be parsed from dates input
+        checkin_date = "2025-11-15"    # This should be parsed from dates input
+        checkout_date = "2025-11-18"   # This should be parsed from dates input
         
         # Parse budget per night (simplified calculation)
         budget_amount = float(budget.replace('$', '').replace(',', ''))
